@@ -1,0 +1,25 @@
+{
+ "version": "v1",
+ "dataset": "m2or[all]",
+ "dataset_fingerprint": "v2-cb35c2eb5ce8a83a",
+ "n_pairs": 46563,
+ "n_molecules": 596,
+ "n_targets": 1237,
+ "active_rate": 0.062281,
+ "label_policy": "native_binary",
+ "target_kind": "receptor",
+ "mol_cutoff": 0.6,
+ "seq_cutoff": 0.6,
+ "linkage": "single",
+ "min_per_class": 5,
+ "merge_small": true,
+ "git_commit": "5726902fb",
+ "created": "2026-11-24T16:41:56",
+ "cells": {
+  "random": 5,
+  "molecule_cold": 142,
+  "target_cold": 129,
+  "both_cold": 10
+ },
+ "undefined_cells": {}
+}

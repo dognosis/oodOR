@@ -1,0 +1,3438 @@
+{
+ "cell": "molecule_cold",
+ "n_folds": 142,
+ "folds": [
+  {
+   "fold_id": "molecule_cold_c1",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 11,
+    "test_inactives": 610
+   },
+   "n_train": 45942,
+   "n_test": 621,
+   "n_test_actives": 11,
+   "sha_train": "7a4a09eadfb063e1",
+   "sha_test": "86dc7bc4d65958ae",
+   "held_mol_ids": [
+    "m_122"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c2",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 13,
+    "test_inactives": 361
+   },
+   "n_train": 46189,
+   "n_test": 374,
+   "n_test_actives": 13,
+   "sha_train": "fe5049dc7a03496c",
+   "sha_test": "640c9304e12cbb59",
+   "held_mol_ids": [
+    "m_82"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c3",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 13,
+    "test_inactives": 785
+   },
+   "n_train": 45765,
+   "n_test": 798,
+   "n_test_actives": 13,
+   "sha_train": "28a96d569bcc2da0",
+   "sha_test": "90592e9c48b56f62",
+   "held_mol_ids": [
+    "m_133",
+    "m_83"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c4",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 27,
+    "test_inactives": 345
+   },
+   "n_train": 46191,
+   "n_test": 372,
+   "n_test_actives": 27,
+   "sha_train": "b6758b91546d7619",
+   "sha_test": "21bc8b4a4d84bbec",
+   "held_mol_ids": [
+    "m_120"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c7",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 9,
+    "test_inactives": 32
+   },
+   "n_train": 46522,
+   "n_test": 41,
+   "n_test_actives": 9,
+   "sha_train": "a72761cba03ed376",
+   "sha_test": "a6188de70d30c065",
+   "held_mol_ids": [
+    "m_478",
+    "m_537"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c8",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 12,
+    "test_inactives": 493
+   },
+   "n_train": 46058,
+   "n_test": 505,
+   "n_test_actives": 12,
+   "sha_train": "1348cc6cabb45b24",
+   "sha_test": "a5a77cf23bb345ab",
+   "held_mol_ids": [
+    "m_108",
+    "m_482",
+    "m_507"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c9",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 9,
+    "test_inactives": 445
+   },
+   "n_train": 46109,
+   "n_test": 454,
+   "n_test_actives": 9,
+   "sha_train": "6d14ec537b1953dd",
+   "sha_test": "5756e0b0d2912dd1",
+   "held_mol_ids": [
+    "m_87"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c10",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 18,
+    "test_inactives": 559
+   },
+   "n_train": 45986,
+   "n_test": 577,
+   "n_test_actives": 18,
+   "sha_train": "88653fbe20e376ea",
+   "sha_test": "66a7d33055f74586",
+   "held_mol_ids": [
+    "m_102",
+    "m_233",
+    "m_447"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c11",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 16,
+    "test_inactives": 151
+   },
+   "n_train": 46396,
+   "n_test": 167,
+   "n_test_actives": 16,
+   "sha_train": "9aa817ba0651ca22",
+   "sha_test": "2cafb2d856f510c3",
+   "held_mol_ids": [
+    "m_433",
+    "m_449",
+    "m_477"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c13",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 8,
+    "test_inactives": 487
+   },
+   "n_train": 46068,
+   "n_test": 495,
+   "n_test_actives": 8,
+   "sha_train": "1ade1a5bd56a5b34",
+   "sha_test": "e860853636064469",
+   "held_mol_ids": [
+    "m_93"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c16",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 10,
+    "test_inactives": 38
+   },
+   "n_train": 46515,
+   "n_test": 48,
+   "n_test_actives": 10,
+   "sha_train": "2c84c5abc684e8ae",
+   "sha_test": "8cc74e8f47d75947",
+   "held_mol_ids": [
+    "m_229"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c23",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 83
+   },
+   "n_train": 46474,
+   "n_test": 89,
+   "n_test_actives": 6,
+   "sha_train": "a0a776e66e4214dc",
+   "sha_test": "90c114db084c2d34",
+   "held_mol_ids": [
+    "m_493"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c24",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 28,
+    "test_inactives": 85
+   },
+   "n_train": 46450,
+   "n_test": 113,
+   "n_test_actives": 28,
+   "sha_train": "3dcb4e10577e3f7e",
+   "sha_test": "9173bf1ff5c4fd9d",
+   "held_mol_ids": [
+    "m_494"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c25",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 86,
+    "test_inactives": 833
+   },
+   "n_train": 45644,
+   "n_test": 919,
+   "n_test_actives": 86,
+   "sha_train": "364c228e6aad5c2f",
+   "sha_test": "5b875a1701cef7d7",
+   "held_mol_ids": [
+    "m_2",
+    "m_420",
+    "m_84"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c27",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 45,
+    "test_inactives": 921
+   },
+   "n_train": 45597,
+   "n_test": 966,
+   "n_test_actives": 45,
+   "sha_train": "83d18ffeb67e51f6",
+   "sha_test": "b8ee9adb10e4544d",
+   "held_mol_ids": [
+    "m_100",
+    "m_66",
+    "m_76"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c29",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 17,
+    "test_inactives": 402
+   },
+   "n_train": 46144,
+   "n_test": 419,
+   "n_test_actives": 17,
+   "sha_train": "fa7b1b3601c44b4d",
+   "sha_test": "6a73694415839106",
+   "held_mol_ids": [
+    "m_211",
+    "m_212",
+    "m_390",
+    "m_47"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c30",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 13,
+    "test_inactives": 38
+   },
+   "n_train": 46512,
+   "n_test": 51,
+   "n_test_actives": 13,
+   "sha_train": "f4f6f89c580ac326",
+   "sha_test": "54a47e5bfc1e8abb",
+   "held_mol_ids": [
+    "m_387",
+    "m_389"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c31",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 40,
+    "test_inactives": 422
+   },
+   "n_train": 46101,
+   "n_test": 462,
+   "n_test_actives": 40,
+   "sha_train": "62d8abd15aad65a5",
+   "sha_test": "efc7d75c9dbc5050",
+   "held_mol_ids": [
+    "m_206",
+    "m_207",
+    "m_385",
+    "m_386",
+    "m_388",
+    "m_79"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c38",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 28,
+    "test_inactives": 440
+   },
+   "n_train": 46095,
+   "n_test": 468,
+   "n_test_actives": 28,
+   "sha_train": "113f46d822e91f27",
+   "sha_test": "f9d03647f8e3ce3f",
+   "held_mol_ids": [
+    "m_103"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c39",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 64,
+    "test_inactives": 543
+   },
+   "n_train": 45956,
+   "n_test": 607,
+   "n_test_actives": 64,
+   "sha_train": "6a881270ced27349",
+   "sha_test": "1da194d34379dd4f",
+   "held_mol_ids": [
+    "m_90"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c42",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 15,
+    "test_inactives": 453
+   },
+   "n_train": 46095,
+   "n_test": 468,
+   "n_test_actives": 15,
+   "sha_train": "d916b175de1d9d77",
+   "sha_test": "e1f182dca4780f6a",
+   "held_mol_ids": [
+    "m_117",
+    "m_271",
+    "m_368"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c43",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 13,
+    "test_inactives": 443
+   },
+   "n_train": 46107,
+   "n_test": 456,
+   "n_test_actives": 13,
+   "sha_train": "c52d7c85c341b7bb",
+   "sha_test": "05eaadccdcc7b0a3",
+   "held_mol_ids": [
+    "m_118"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c44",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 96,
+    "test_inactives": 240
+   },
+   "n_train": 46227,
+   "n_test": 336,
+   "n_test_actives": 96,
+   "sha_train": "bc0f991b172286b3",
+   "sha_test": "b216772b9a68e4c5",
+   "held_mol_ids": [
+    "m_1",
+    "m_171",
+    "m_397"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c45",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 10,
+    "test_inactives": 56
+   },
+   "n_train": 46497,
+   "n_test": 66,
+   "n_test_actives": 10,
+   "sha_train": "dcd6a6e520662df0",
+   "sha_test": "d7a7b836d55d55e6",
+   "held_mol_ids": [
+    "m_0",
+    "m_255",
+    "m_359"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c49",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 11,
+    "test_inactives": 81
+   },
+   "n_train": 46471,
+   "n_test": 92,
+   "n_test_actives": 11,
+   "sha_train": "c5702f8321df30e6",
+   "sha_test": "a225ba20d498c2b6",
+   "held_mol_ids": [
+    "m_227",
+    "m_497"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c51",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 43,
+    "test_inactives": 36
+   },
+   "n_train": 46484,
+   "n_test": 79,
+   "n_test_actives": 43,
+   "sha_train": "a627d8c29dd83931",
+   "sha_test": "3939506e5e31bf4d",
+   "held_mol_ids": [
+    "m_137"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c53",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 8,
+    "test_inactives": 446
+   },
+   "n_train": 46109,
+   "n_test": 454,
+   "n_test_actives": 8,
+   "sha_train": "e9be75a098dd58f9",
+   "sha_test": "8aa1b4033b70ff6d",
+   "held_mol_ids": [
+    "m_98"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c58",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 7,
+    "test_inactives": 17
+   },
+   "n_train": 46539,
+   "n_test": 24,
+   "n_test_actives": 7,
+   "sha_train": "e1a7dabf0ff3fa66",
+   "sha_test": "9a9a67fcafa915fe",
+   "held_mol_ids": [
+    "m_315",
+    "m_316",
+    "m_338"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c77",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 52
+   },
+   "n_train": 46506,
+   "n_test": 57,
+   "n_test_actives": 5,
+   "sha_train": "cba9aa5175712fc8",
+   "sha_test": "54d4deccf6fcd645",
+   "held_mol_ids": [
+    "m_191"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c79",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 39,
+    "test_inactives": 73
+   },
+   "n_train": 46451,
+   "n_test": 112,
+   "n_test_actives": 39,
+   "sha_train": "fd848c5fd858c5d9",
+   "sha_test": "e83291d515c52101",
+   "held_mol_ids": [
+    "m_19"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c83",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 28,
+    "test_inactives": 155
+   },
+   "n_train": 46380,
+   "n_test": 183,
+   "n_test_actives": 28,
+   "sha_train": "6159d66bd4ec6ccf",
+   "sha_test": "b939b94502e57a9f",
+   "held_mol_ids": [
+    "m_243",
+    "m_244",
+    "m_245",
+    "m_246",
+    "m_247",
+    "m_250",
+    "m_251",
+    "m_383",
+    "m_469"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c86",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 15,
+    "test_inactives": 103
+   },
+   "n_train": 46445,
+   "n_test": 118,
+   "n_test_actives": 15,
+   "sha_train": "d5956188b63c181a",
+   "sha_test": "1b87310ce8ce1768",
+   "held_mol_ids": [
+    "m_124",
+    "m_67"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c87",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 15,
+    "test_inactives": 54
+   },
+   "n_train": 46494,
+   "n_test": 69,
+   "n_test_actives": 15,
+   "sha_train": "ee399bfd4d8cde00",
+   "sha_test": "3b74a2bd43a1dd83",
+   "held_mol_ids": [
+    "m_15",
+    "m_71"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c88",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 16,
+    "test_inactives": 20
+   },
+   "n_train": 46527,
+   "n_test": 36,
+   "n_test_actives": 16,
+   "sha_train": "dc5aedf194111cb9",
+   "sha_test": "0cd6b644f71ff826",
+   "held_mol_ids": [
+    "m_125",
+    "m_72"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c89",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 7,
+    "test_inactives": 7
+   },
+   "n_train": 46549,
+   "n_test": 14,
+   "n_test_actives": 7,
+   "sha_train": "b867762053d93a48",
+   "sha_test": "1f3f3ee8234a738c",
+   "held_mol_ids": [
+    "m_135"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c90",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 7,
+    "test_inactives": 7
+   },
+   "n_train": 46549,
+   "n_test": 14,
+   "n_test_actives": 7,
+   "sha_train": "4bdb03c01132f0a7",
+   "sha_test": "39d4d5a70d600e7d",
+   "held_mol_ids": [
+    "m_156"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c91",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 7,
+    "test_inactives": 11
+   },
+   "n_train": 46545,
+   "n_test": 18,
+   "n_test_actives": 7,
+   "sha_train": "ac2287092de97610",
+   "sha_test": "546e3bdaaa671e60",
+   "held_mol_ids": [
+    "m_62"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c93",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 9,
+    "test_inactives": 50
+   },
+   "n_train": 46504,
+   "n_test": 59,
+   "n_test_actives": 9,
+   "sha_train": "d4ac517b6fa473d9",
+   "sha_test": "186be9dda87adfbd",
+   "held_mol_ids": [
+    "m_69"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c94",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 7,
+    "test_inactives": 14
+   },
+   "n_train": 46542,
+   "n_test": 21,
+   "n_test_actives": 7,
+   "sha_train": "b38183ad6352be6b",
+   "sha_test": "9fd3bcf61b11221a",
+   "held_mol_ids": [
+    "m_10"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c95",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 10,
+    "test_inactives": 612
+   },
+   "n_train": 45941,
+   "n_test": 622,
+   "n_test_actives": 10,
+   "sha_train": "e8fd8897fe9757f2",
+   "sha_test": "61be2e79a61f119c",
+   "held_mol_ids": [
+    "m_123"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c96",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 8,
+    "test_inactives": 10
+   },
+   "n_train": 46545,
+   "n_test": 18,
+   "n_test_actives": 8,
+   "sha_train": "4ebcc9aca2183cb9",
+   "sha_test": "9d3a09b4ec4228ee",
+   "held_mol_ids": [
+    "m_65"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c99",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 7,
+    "test_inactives": 46
+   },
+   "n_train": 46510,
+   "n_test": 53,
+   "n_test_actives": 7,
+   "sha_train": "d494de7b2159ddf2",
+   "sha_test": "7a4c8c50f6cd9696",
+   "held_mol_ids": [
+    "m_63"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c100",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 9,
+    "test_inactives": 5
+   },
+   "n_train": 46549,
+   "n_test": 14,
+   "n_test_actives": 9,
+   "sha_train": "335afba20a198729",
+   "sha_test": "ceb96d2d6c9ef91d",
+   "held_mol_ids": [
+    "m_31"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c101",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 9,
+    "test_inactives": 12
+   },
+   "n_train": 46542,
+   "n_test": 21,
+   "n_test_actives": 9,
+   "sha_train": "17fe19fd610b5eea",
+   "sha_test": "156c945331884104",
+   "held_mol_ids": [
+    "m_64"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c102",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 7,
+    "test_inactives": 7
+   },
+   "n_train": 46549,
+   "n_test": 14,
+   "n_test_actives": 7,
+   "sha_train": "e6538316e4815cd3",
+   "sha_test": "f1ddc960890d0fd6",
+   "held_mol_ids": [
+    "m_61"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c110",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 10,
+    "test_inactives": 518
+   },
+   "n_train": 46035,
+   "n_test": 528,
+   "n_test_actives": 10,
+   "sha_train": "bdf792399a0e0755",
+   "sha_test": "8b9f863cceaff492",
+   "held_mol_ids": [
+    "m_97"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c115",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 16,
+    "test_inactives": 40
+   },
+   "n_train": 46507,
+   "n_test": 56,
+   "n_test_actives": 16,
+   "sha_train": "3b3acc9dc567bf41",
+   "sha_test": "bf3c0ae2748156f9",
+   "held_mol_ids": [
+    "m_221",
+    "m_345",
+    "m_347",
+    "m_351"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c125",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 20,
+    "test_inactives": 457
+   },
+   "n_train": 46086,
+   "n_test": 477,
+   "n_test_actives": 20,
+   "sha_train": "7151d575fb8747df",
+   "sha_test": "786da35e934e739b",
+   "held_mol_ids": [
+    "m_235",
+    "m_358",
+    "m_94"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c126",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 160,
+    "test_inactives": 3207
+   },
+   "n_train": 43196,
+   "n_test": 3367,
+   "n_test_actives": 160,
+   "sha_train": "e6313bc8d231cf77",
+   "sha_test": "db8ef3cc75e0797f",
+   "held_mol_ids": [
+    "m_127",
+    "m_140",
+    "m_166",
+    "m_182",
+    "m_183",
+    "m_185",
+    "m_186",
+    "m_187",
+    "m_193",
+    "m_194",
+    "m_195",
+    "m_201",
+    "m_252",
+    "m_253",
+    "m_256",
+    "m_257",
+    "m_260",
+    "m_317",
+    "m_377",
+    "m_399",
+    "m_444",
+    "m_445",
+    "m_46",
+    "m_489",
+    "m_49",
+    "m_506",
+    "m_516",
+    "m_517",
+    "m_518",
+    "m_538",
+    "m_553",
+    "m_58",
+    "m_86",
+    "m_96"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c131",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 30,
+    "test_inactives": 1180
+   },
+   "n_train": 45353,
+   "n_test": 1210,
+   "n_test_actives": 30,
+   "sha_train": "0450bbf79635c7a7",
+   "sha_test": "5b14ae8ce5174bc5",
+   "held_mol_ids": [
+    "m_205",
+    "m_210",
+    "m_365",
+    "m_367"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c135",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 8,
+    "test_inactives": 84
+   },
+   "n_train": 46471,
+   "n_test": 92,
+   "n_test_actives": 8,
+   "sha_train": "d604986831de4535",
+   "sha_test": "b8b3a8503405c5a3",
+   "held_mol_ids": [
+    "m_334",
+    "m_416",
+    "m_419",
+    "m_455",
+    "m_457",
+    "m_459"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c141",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 19,
+    "test_inactives": 169
+   },
+   "n_train": 46375,
+   "n_test": 188,
+   "n_test_actives": 19,
+   "sha_train": "5feb5601b8dd3eea",
+   "sha_test": "d96b97fef063b2d2",
+   "held_mol_ids": [
+    "m_160",
+    "m_223",
+    "m_504"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c142",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 53,
+    "test_inactives": 1150
+   },
+   "n_train": 45360,
+   "n_test": 1203,
+   "n_test_actives": 53,
+   "sha_train": "1ce7c6a60fb0e7a1",
+   "sha_test": "f54eb1d712b6f105",
+   "held_mol_ids": [
+    "m_143",
+    "m_161",
+    "m_162",
+    "m_163",
+    "m_398",
+    "m_4",
+    "m_407",
+    "m_528",
+    "m_6",
+    "m_7"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c145",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 83,
+    "test_inactives": 519
+   },
+   "n_train": 45961,
+   "n_test": 602,
+   "n_test_actives": 83,
+   "sha_train": "856ed55911993f46",
+   "sha_test": "b84e785825efeed0",
+   "held_mol_ids": [
+    "m_104",
+    "m_192",
+    "m_487",
+    "m_548"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c146",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 11,
+    "test_inactives": 503
+   },
+   "n_train": 46049,
+   "n_test": 514,
+   "n_test_actives": 11,
+   "sha_train": "c1fc1c3f8b57f2c1",
+   "sha_test": "51119f6ad968dc94",
+   "held_mol_ids": [
+    "m_190",
+    "m_36"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c147",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 32,
+    "test_inactives": 474
+   },
+   "n_train": 46057,
+   "n_test": 506,
+   "n_test_actives": 32,
+   "sha_train": "13f1c2572c8aeb47",
+   "sha_test": "94a3a13e9e859395",
+   "held_mol_ids": [
+    "m_153",
+    "m_95"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c148",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 12,
+    "test_inactives": 121
+   },
+   "n_train": 46430,
+   "n_test": 133,
+   "n_test_actives": 12,
+   "sha_train": "48d8cfb13f654eac",
+   "sha_test": "aa1e2ec0cc5f6c0d",
+   "held_mol_ids": [
+    "m_28",
+    "m_29",
+    "m_75"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c169",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 42
+   },
+   "n_train": 46516,
+   "n_test": 47,
+   "n_test_actives": 5,
+   "sha_train": "e31e3575c2636fe0",
+   "sha_test": "5ec6d696ccce8688",
+   "held_mol_ids": [
+    "m_263"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c171",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 13
+   },
+   "n_train": 46545,
+   "n_test": 18,
+   "n_test_actives": 5,
+   "sha_train": "7a6884da8081f4ed",
+   "sha_test": "604e7350f6f61787",
+   "held_mol_ids": [
+    "m_177",
+    "m_178",
+    "m_424"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c172",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 23,
+    "test_inactives": 98
+   },
+   "n_train": 46442,
+   "n_test": 121,
+   "n_test_actives": 23,
+   "sha_train": "6261a08fd5d9d895",
+   "sha_test": "f26b976396ee13c4",
+   "held_mol_ids": [
+    "m_154",
+    "m_175",
+    "m_479"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c189",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 16,
+    "test_inactives": 53
+   },
+   "n_train": 46494,
+   "n_test": 69,
+   "n_test_actives": 16,
+   "sha_train": "7f765c4383f08dd0",
+   "sha_test": "3dae2d444c3fb737",
+   "held_mol_ids": [
+    "m_214"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c191",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 44
+   },
+   "n_train": 46513,
+   "n_test": 50,
+   "n_test_actives": 6,
+   "sha_train": "6347a94ed14b878f",
+   "sha_test": "0a50d98b53866f79",
+   "held_mol_ids": [
+    "m_266"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c192",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 51
+   },
+   "n_train": 46506,
+   "n_test": 57,
+   "n_test_actives": 6,
+   "sha_train": "0d246a1940f687a0",
+   "sha_test": "5ac535bb7f34b01e",
+   "held_mol_ids": [
+    "m_52"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c197",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 14,
+    "test_inactives": 482
+   },
+   "n_train": 46067,
+   "n_test": 496,
+   "n_test_actives": 14,
+   "sha_train": "fb8eb4cecec82f39",
+   "sha_test": "a69d0812ea6d3fec",
+   "held_mol_ids": [
+    "m_105"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c199",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 12,
+    "test_inactives": 451
+   },
+   "n_train": 46100,
+   "n_test": 463,
+   "n_test_actives": 12,
+   "sha_train": "875c94b44f817856",
+   "sha_test": "6b03ba24e6272c8b",
+   "held_mol_ids": [
+    "m_274",
+    "m_88"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c200",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 137,
+    "test_inactives": 881
+   },
+   "n_train": 45545,
+   "n_test": 1018,
+   "n_test_actives": 137,
+   "sha_train": "8e8ea16b570de2e6",
+   "sha_test": "a54d6fb3f3447b12",
+   "held_mol_ids": [
+    "m_111",
+    "m_296",
+    "m_300",
+    "m_514",
+    "m_59"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c201",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 119,
+    "test_inactives": 933
+   },
+   "n_train": 45511,
+   "n_test": 1052,
+   "n_test_actives": 119,
+   "sha_train": "d037cea7def424d2",
+   "sha_test": "30628c4152961c8f",
+   "held_mol_ids": [
+    "m_101",
+    "m_27",
+    "m_304",
+    "m_375",
+    "m_515",
+    "m_70"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c202",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 11
+   },
+   "n_train": 46547,
+   "n_test": 16,
+   "n_test_actives": 5,
+   "sha_train": "03ac1936a807b4d4",
+   "sha_test": "cdbb1d60c113f1e0",
+   "held_mol_ids": [
+    "m_265"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c205",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 9,
+    "test_inactives": 11
+   },
+   "n_train": 46543,
+   "n_test": 20,
+   "n_test_actives": 9,
+   "sha_train": "b4c6ecc737f0600d",
+   "sha_test": "defa92df94c654e7",
+   "held_mol_ids": [
+    "m_35",
+    "m_557",
+    "m_570",
+    "m_578",
+    "m_579"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c207",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 61,
+    "test_inactives": 395
+   },
+   "n_train": 46107,
+   "n_test": 456,
+   "n_test_actives": 61,
+   "sha_train": "151d616d0296aacc",
+   "sha_test": "d898a68552ea4dde",
+   "held_mol_ids": [
+    "m_115"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c209",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 10,
+    "test_inactives": 444
+   },
+   "n_train": 46109,
+   "n_test": 454,
+   "n_test_actives": 10,
+   "sha_train": "91b56157f39e0751",
+   "sha_test": "1e1e3da18fa87b56",
+   "held_mol_ids": [
+    "m_91"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c212",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 9
+   },
+   "n_train": 46548,
+   "n_test": 15,
+   "n_test_actives": 6,
+   "sha_train": "94d47d4aafea0936",
+   "sha_test": "f974ca0ef8d32194",
+   "held_mol_ids": [
+    "m_328",
+    "m_344"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c213",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 6
+   },
+   "n_train": 46552,
+   "n_test": 11,
+   "n_test_actives": 5,
+   "sha_train": "78062bdd2ebca99c",
+   "sha_test": "27c80d4be2648d1b",
+   "held_mol_ids": [
+    "m_174"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c214",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 608
+   },
+   "n_train": 45950,
+   "n_test": 613,
+   "n_test_actives": 5,
+   "sha_train": "6047712b9c55dc44",
+   "sha_test": "f4dac9d6efdf779c",
+   "held_mol_ids": [
+    "m_294"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c217",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 45
+   },
+   "n_train": 46512,
+   "n_test": 51,
+   "n_test_actives": 6,
+   "sha_train": "b654ba2c59fcbd8e",
+   "sha_test": "f93e7b9ca869c9a5",
+   "held_mol_ids": [
+    "m_281",
+    "m_352"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c223",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 15,
+    "test_inactives": 131
+   },
+   "n_train": 46417,
+   "n_test": 146,
+   "n_test_actives": 15,
+   "sha_train": "71b1bb7b249a2e26",
+   "sha_test": "426d1f43b38b85ca",
+   "held_mol_ids": [
+    "m_282",
+    "m_474"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c226",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 84
+   },
+   "n_train": 46473,
+   "n_test": 90,
+   "n_test_actives": 6,
+   "sha_train": "ac4409470ab5ad8b",
+   "sha_test": "feb040b9c73e295d",
+   "held_mol_ids": [
+    "m_391"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c227",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 56,
+    "test_inactives": 431
+   },
+   "n_train": 46076,
+   "n_test": 487,
+   "n_test_actives": 56,
+   "sha_train": "2c95f6f8feb1cc75",
+   "sha_test": "df51736a38d5b466",
+   "held_mol_ids": [
+    "m_81"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c231",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 31,
+    "test_inactives": 342
+   },
+   "n_train": 46190,
+   "n_test": 373,
+   "n_test_actives": 31,
+   "sha_train": "96ebda03baf54ffd",
+   "sha_test": "2c9f4c542bf5b823",
+   "held_mol_ids": [
+    "m_119"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c234",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 17,
+    "test_inactives": 677
+   },
+   "n_train": 45869,
+   "n_test": 694,
+   "n_test_actives": 17,
+   "sha_train": "f5d363f04fd66d9b",
+   "sha_test": "02f14567e3807301",
+   "held_mol_ids": [
+    "m_216"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c239",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 23,
+    "test_inactives": 486
+   },
+   "n_train": 46054,
+   "n_test": 509,
+   "n_test_actives": 23,
+   "sha_train": "905ca1083e435445",
+   "sha_test": "0d9bc10629cfcb1e",
+   "held_mol_ids": [
+    "m_33"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c241",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 82
+   },
+   "n_train": 46476,
+   "n_test": 87,
+   "n_test_actives": 5,
+   "sha_train": "e7574dcf91df6105",
+   "sha_test": "8af1aea88e96ba57",
+   "held_mol_ids": [
+    "m_164",
+    "m_165",
+    "m_170",
+    "m_179"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c243",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 91
+   },
+   "n_train": 46467,
+   "n_test": 96,
+   "n_test_actives": 5,
+   "sha_train": "05fd26183f60fcb8",
+   "sha_test": "cf0b1db698dfb3b5",
+   "held_mol_ids": [
+    "m_341",
+    "m_500"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c244",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 46,
+    "test_inactives": 373
+   },
+   "n_train": 46144,
+   "n_test": 419,
+   "n_test_actives": 46,
+   "sha_train": "289f9badfe608f58",
+   "sha_test": "a3c537016136839b",
+   "held_mol_ids": [
+    "m_157",
+    "m_158",
+    "m_197",
+    "m_198",
+    "m_30",
+    "m_408",
+    "m_410",
+    "m_48",
+    "m_50",
+    "m_51"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c245",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 139,
+    "test_inactives": 2458
+   },
+   "n_train": 43966,
+   "n_test": 2597,
+   "n_test_actives": 139,
+   "sha_train": "d8670595372aa796",
+   "sha_test": "dc1f0efafd0d2ee2",
+   "held_mol_ids": [
+    "m_12",
+    "m_126",
+    "m_145",
+    "m_18",
+    "m_20",
+    "m_200",
+    "m_208",
+    "m_209",
+    "m_32",
+    "m_340",
+    "m_400",
+    "m_401",
+    "m_402",
+    "m_403",
+    "m_404",
+    "m_405",
+    "m_406",
+    "m_409",
+    "m_411",
+    "m_412",
+    "m_425",
+    "m_426",
+    "m_427",
+    "m_428",
+    "m_429",
+    "m_453",
+    "m_498",
+    "m_499",
+    "m_54",
+    "m_555",
+    "m_556",
+    "m_568",
+    "m_569",
+    "m_57",
+    "m_80",
+    "m_9"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c247",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 93,
+    "test_inactives": 2926
+   },
+   "n_train": 43544,
+   "n_test": 3019,
+   "n_test_actives": 93,
+   "sha_train": "35d64998792398f6",
+   "sha_test": "68660141b2087975",
+   "held_mol_ids": [
+    "m_106",
+    "m_107",
+    "m_114",
+    "m_199",
+    "m_21",
+    "m_215",
+    "m_22",
+    "m_225",
+    "m_23",
+    "m_24",
+    "m_25",
+    "m_26",
+    "m_327",
+    "m_329",
+    "m_330",
+    "m_335",
+    "m_337",
+    "m_39",
+    "m_40",
+    "m_41",
+    "m_42",
+    "m_43",
+    "m_434",
+    "m_435",
+    "m_436",
+    "m_437",
+    "m_438",
+    "m_44",
+    "m_463",
+    "m_471",
+    "m_473",
+    "m_476",
+    "m_480",
+    "m_502",
+    "m_547",
+    "m_550",
+    "m_78",
+    "m_92"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c252",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 488
+   },
+   "n_train": 46070,
+   "n_test": 493,
+   "n_test_actives": 5,
+   "sha_train": "3317634ebeaf4b42",
+   "sha_test": "1869faa28cc0a632",
+   "held_mol_ids": [
+    "m_85"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c255",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 188
+   },
+   "n_train": 46369,
+   "n_test": 194,
+   "n_test_actives": 6,
+   "sha_train": "e53c4c70c5adc657",
+   "sha_test": "ef18309fe8952a07",
+   "held_mol_ids": [
+    "m_320",
+    "m_321",
+    "m_379",
+    "m_543"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c258",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 13,
+    "test_inactives": 442
+   },
+   "n_train": 46108,
+   "n_test": 455,
+   "n_test_actives": 13,
+   "sha_train": "6ee39dff2a4a51ff",
+   "sha_test": "2778642f356049d1",
+   "held_mol_ids": [
+    "m_89"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c264",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 7,
+    "test_inactives": 41
+   },
+   "n_train": 46515,
+   "n_test": 48,
+   "n_test_actives": 7,
+   "sha_train": "8e5b91d9c811714e",
+   "sha_test": "708e47d9dcbe4fb4",
+   "held_mol_ids": [
+    "m_138"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c276",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 9,
+    "test_inactives": 446
+   },
+   "n_train": 46108,
+   "n_test": 455,
+   "n_test_actives": 9,
+   "sha_train": "c9ace2e907a61445",
+   "sha_test": "18b77c1f701bd4f7",
+   "held_mol_ids": [
+    "m_110"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c280",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 84
+   },
+   "n_train": 46473,
+   "n_test": 90,
+   "n_test_actives": 6,
+   "sha_train": "a7bad51a0e69952d",
+   "sha_test": "21fdbecfa8f7b0f5",
+   "held_mol_ids": [
+    "m_505"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c289",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 7,
+    "test_inactives": 487
+   },
+   "n_train": 46069,
+   "n_test": 494,
+   "n_test_actives": 7,
+   "sha_train": "b94a8bd643a94ac9",
+   "sha_test": "b176801c8cb418b1",
+   "held_mol_ids": [
+    "m_109"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c311",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 16,
+    "test_inactives": 161
+   },
+   "n_train": 46386,
+   "n_test": 177,
+   "n_test_actives": 16,
+   "sha_train": "553b5c19b7f11e0e",
+   "sha_test": "779f457fbcd8246e",
+   "held_mol_ids": [
+    "m_37"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c319",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 11,
+    "test_inactives": 80
+   },
+   "n_train": 46472,
+   "n_test": 91,
+   "n_test_actives": 11,
+   "sha_train": "2292c19e7d5d506c",
+   "sha_test": "5efff3922fad2006",
+   "held_mol_ids": [
+    "m_224"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c326",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 7,
+    "test_inactives": 7
+   },
+   "n_train": 46549,
+   "n_test": 14,
+   "n_test_actives": 7,
+   "sha_train": "7a4120af53e4ddf5",
+   "sha_test": "08849e96c9ac9eb5",
+   "held_mol_ids": [
+    "m_60"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c335",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 322,
+    "test_inactives": 175
+   },
+   "n_train": 46066,
+   "n_test": 497,
+   "n_test_actives": 322,
+   "sha_train": "4f1bb95115ee8d5d",
+   "sha_test": "afd7e5083deb70b4",
+   "held_mol_ids": [
+    "m_121"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_c341",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 1,
+    "merged": false,
+    "n_clusters_total": 344,
+    "test_actives": 7,
+    "test_inactives": 447
+   },
+   "n_train": 46109,
+   "n_test": 454,
+   "n_test_actives": 7,
+   "sha_train": "83ff8f4f049788c1",
+   "sha_test": "61cf2c77161976ff",
+   "held_mol_ids": [
+    "m_112"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m160x6",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 6,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 100
+   },
+   "n_train": 46457,
+   "n_test": 106,
+   "n_test_actives": 6,
+   "sha_train": "b4402119a9d9b392",
+   "sha_test": "a36c7939eb2b19cb",
+   "held_mol_ids": [
+    "m_132",
+    "m_173",
+    "m_284",
+    "m_290",
+    "m_295",
+    "m_483"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m256x5",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 5,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 150
+   },
+   "n_train": 46408,
+   "n_test": 155,
+   "n_test_actives": 5,
+   "sha_train": "b48a440432407e34",
+   "sha_test": "d5070156e64cc014",
+   "held_mol_ids": [
+    "m_150",
+    "m_180",
+    "m_226",
+    "m_413",
+    "m_510",
+    "m_583"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m120x4",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 4,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 926
+   },
+   "n_train": 45631,
+   "n_test": 932,
+   "n_test_actives": 6,
+   "sha_train": "72931de75c3ae0c0",
+   "sha_test": "c23117e471f0885f",
+   "held_mol_ids": [
+    "m_116",
+    "m_288",
+    "m_364",
+    "m_8"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m292x4",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 4,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 7,
+    "test_inactives": 8
+   },
+   "n_train": 46548,
+   "n_test": 15,
+   "n_test_actives": 7,
+   "sha_train": "559db3cc95b1b5ab",
+   "sha_test": "1985dc5e5fb1b272",
+   "held_mol_ids": [
+    "m_350",
+    "m_441",
+    "m_466",
+    "m_571"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m36x12",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 12,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 205
+   },
+   "n_train": 46353,
+   "n_test": 210,
+   "n_test_actives": 5,
+   "sha_train": "52f7993ffb24130b",
+   "sha_test": "bdf36cbb6a4d57f5",
+   "held_mol_ids": [
+    "m_16",
+    "m_219",
+    "m_276",
+    "m_292",
+    "m_311",
+    "m_355",
+    "m_371",
+    "m_372",
+    "m_395",
+    "m_450",
+    "m_460",
+    "m_484",
+    "m_486",
+    "m_540",
+    "m_589"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m65x3",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 3,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 7,
+    "test_inactives": 616
+   },
+   "n_train": 45940,
+   "n_test": 623,
+   "n_test_actives": 7,
+   "sha_train": "3785cdff8639d731",
+   "sha_test": "a4f4e665476a79be",
+   "held_mol_ids": [
+    "m_213",
+    "m_305",
+    "m_333"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m183x6",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 6,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 172
+   },
+   "n_train": 46385,
+   "n_test": 178,
+   "n_test_actives": 6,
+   "sha_train": "90c72a3bbbf79474",
+   "sha_test": "66068f72b2fcc5cb",
+   "held_mol_ids": [
+    "m_302",
+    "m_394",
+    "m_451",
+    "m_452",
+    "m_465",
+    "m_539",
+    "m_566"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m155x7",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 7,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 104
+   },
+   "n_train": 46453,
+   "n_test": 110,
+   "n_test_actives": 6,
+   "sha_train": "219411ef645a8329",
+   "sha_test": "3e51595f5a251a36",
+   "held_mol_ids": [
+    "m_218",
+    "m_261",
+    "m_269",
+    "m_270",
+    "m_279",
+    "m_531",
+    "m_593"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m32x9",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 9,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 241
+   },
+   "n_train": 46317,
+   "n_test": 246,
+   "n_test_actives": 5,
+   "sha_train": "f56eac1b664f9cbe",
+   "sha_test": "334654c0c2c573c4",
+   "held_mol_ids": [
+    "m_196",
+    "m_237",
+    "m_384",
+    "m_396",
+    "m_443",
+    "m_467",
+    "m_55",
+    "m_554",
+    "m_582"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m210x4",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 4,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 57
+   },
+   "n_train": 46501,
+   "n_test": 62,
+   "n_test_actives": 5,
+   "sha_train": "feee7e59abbe0c0a",
+   "sha_test": "2f03d2f0f5563cad",
+   "held_mol_ids": [
+    "m_228",
+    "m_310",
+    "m_432",
+    "m_573"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m263x5",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 5,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 7,
+    "test_inactives": 135
+   },
+   "n_train": 46421,
+   "n_test": 142,
+   "n_test_actives": 7,
+   "sha_train": "31eb5bd245d3e7df",
+   "sha_test": "f8990441fa7a6f09",
+   "held_mol_ids": [
+    "m_131",
+    "m_309",
+    "m_339",
+    "m_417",
+    "m_468",
+    "m_542"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m118x4",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 4,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 26
+   },
+   "n_train": 46531,
+   "n_test": 32,
+   "n_test_actives": 6,
+   "sha_train": "03b33fcdfdb0e892",
+   "sha_test": "7f9e4feba045b36c",
+   "held_mol_ids": [
+    "m_11",
+    "m_234",
+    "m_326",
+    "m_376"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m248x4",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 4,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 13
+   },
+   "n_train": 46544,
+   "n_test": 19,
+   "n_test_actives": 6,
+   "sha_train": "54b4e5b7595b8cbc",
+   "sha_test": "4d88dad9efae2723",
+   "held_mol_ids": [
+    "m_155",
+    "m_203",
+    "m_322",
+    "m_567"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m170x4",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 4,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 7,
+    "test_inactives": 617
+   },
+   "n_train": 45939,
+   "n_test": 624,
+   "n_test_actives": 7,
+   "sha_train": "d3c8e93b6819d018",
+   "sha_test": "728033bf631249fc",
+   "held_mol_ids": [
+    "m_129",
+    "m_217",
+    "m_267",
+    "m_513"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m340x5",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 5,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 31
+   },
+   "n_train": 46527,
+   "n_test": 36,
+   "n_test_actives": 5,
+   "sha_train": "8499d6613f6e4cc8",
+   "sha_test": "75a34b8872be8633",
+   "held_mol_ids": [
+    "m_167",
+    "m_343",
+    "m_354",
+    "m_382",
+    "m_511",
+    "m_594"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m158x10",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 10,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 143
+   },
+   "n_train": 46415,
+   "n_test": 148,
+   "n_test_actives": 5,
+   "sha_train": "d275d7200255d67a",
+   "sha_test": "743cf4d558ab2f24",
+   "held_mol_ids": [
+    "m_14",
+    "m_242",
+    "m_285",
+    "m_286",
+    "m_298",
+    "m_3",
+    "m_342",
+    "m_369",
+    "m_370",
+    "m_430",
+    "m_492",
+    "m_512",
+    "m_536"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m85x5",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 5,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 7,
+    "test_inactives": 209
+   },
+   "n_train": 46347,
+   "n_test": 216,
+   "n_test_actives": 7,
+   "sha_train": "11954e9404b0aad8",
+   "sha_test": "3806ff9c47cd30a7",
+   "held_mol_ids": [
+    "m_241",
+    "m_431",
+    "m_485",
+    "m_496",
+    "m_533",
+    "m_551"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m307x15",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 15,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 340
+   },
+   "n_train": 46217,
+   "n_test": 346,
+   "n_test_actives": 6,
+   "sha_train": "2886190128a35d9a",
+   "sha_test": "03ee78e296448ab2",
+   "held_mol_ids": [
+    "m_13",
+    "m_134",
+    "m_188",
+    "m_189",
+    "m_278",
+    "m_314",
+    "m_318",
+    "m_378",
+    "m_415",
+    "m_519",
+    "m_523",
+    "m_53",
+    "m_530",
+    "m_534",
+    "m_552",
+    "m_562",
+    "m_577",
+    "m_588"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m163x8",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 8,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 8,
+    "test_inactives": 144
+   },
+   "n_train": 46411,
+   "n_test": 152,
+   "n_test_actives": 8,
+   "sha_train": "18d772b3d2fa8b7c",
+   "sha_test": "be93cddeeab72fab",
+   "held_mol_ids": [
+    "m_238",
+    "m_239",
+    "m_272",
+    "m_299",
+    "m_362",
+    "m_393",
+    "m_442",
+    "m_448",
+    "m_472",
+    "m_481"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m133x6",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 6,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 112
+   },
+   "n_train": 46445,
+   "n_test": 118,
+   "n_test_actives": 6,
+   "sha_train": "ea3fd6fbab670d14",
+   "sha_test": "8a55e52bb8e22c02",
+   "held_mol_ids": [
+    "m_169",
+    "m_202",
+    "m_273",
+    "m_323",
+    "m_324",
+    "m_527",
+    "m_574",
+    "m_586",
+    "m_74"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m338x7",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 7,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 67
+   },
+   "n_train": 46491,
+   "n_test": 72,
+   "n_test_actives": 5,
+   "sha_train": "1a75331ece78a2be",
+   "sha_test": "92d9849972ecb345",
+   "held_mol_ids": [
+    "m_151",
+    "m_168",
+    "m_176",
+    "m_184",
+    "m_332",
+    "m_462",
+    "m_495",
+    "m_591"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m305x7",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 7,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 7,
+    "test_inactives": 137
+   },
+   "n_train": 46419,
+   "n_test": 144,
+   "n_test_actives": 7,
+   "sha_train": "5ab957c37e9186ca",
+   "sha_test": "9814b45d4184cbc2",
+   "held_mol_ids": [
+    "m_141",
+    "m_142",
+    "m_147",
+    "m_297",
+    "m_381",
+    "m_422",
+    "m_529",
+    "m_546",
+    "m_564"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m140x7",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 7,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 8,
+    "test_inactives": 66
+   },
+   "n_train": 46489,
+   "n_test": 74,
+   "n_test_actives": 8,
+   "sha_train": "5a4834a21303dd91",
+   "sha_test": "78b0abd1448629bc",
+   "held_mol_ids": [
+    "m_128",
+    "m_144",
+    "m_146",
+    "m_268",
+    "m_363",
+    "m_475",
+    "m_68"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m41x6",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 6,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 734
+   },
+   "n_train": 45824,
+   "n_test": 739,
+   "n_test_actives": 5,
+   "sha_train": "716d532541fccc7c",
+   "sha_test": "081a9bfe0a83cb52",
+   "held_mol_ids": [
+    "m_275",
+    "m_312",
+    "m_501",
+    "m_508",
+    "m_535",
+    "m_56",
+    "m_590"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m233x2",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 2,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 7,
+    "test_inactives": 6
+   },
+   "n_train": 46550,
+   "n_test": 13,
+   "n_test_actives": 7,
+   "sha_train": "f9d8ddca541d89ea",
+   "sha_test": "9efcc0fe4a8c2f5c",
+   "held_mol_ids": [
+    "m_331",
+    "m_392",
+    "m_559",
+    "m_560",
+    "m_563"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m69x7",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 7,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 7,
+    "test_inactives": 96
+   },
+   "n_train": 46460,
+   "n_test": 103,
+   "n_test_actives": 7,
+   "sha_train": "3deb5048a281b94c",
+   "sha_test": "85550a65f5ef7714",
+   "held_mol_ids": [
+    "m_139",
+    "m_231",
+    "m_258",
+    "m_262",
+    "m_414",
+    "m_461",
+    "m_521",
+    "m_525",
+    "m_565"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m166x7",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 7,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 7,
+    "test_inactives": 510
+   },
+   "n_train": 46046,
+   "n_test": 517,
+   "n_test_actives": 7,
+   "sha_train": "724ab0fcc2fd978e",
+   "sha_test": "da8a68dacafe57c1",
+   "held_mol_ids": [
+    "m_113",
+    "m_230",
+    "m_264",
+    "m_291",
+    "m_366",
+    "m_439",
+    "m_446",
+    "m_45"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m137x3",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 3,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 9
+   },
+   "n_train": 46549,
+   "n_test": 14,
+   "n_test_actives": 5,
+   "sha_train": "4c20fc428f1f9f2e",
+   "sha_test": "741cd3ee1fdfb65b",
+   "held_mol_ids": [
+    "m_204",
+    "m_38",
+    "m_418"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m294x2",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 2,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 7
+   },
+   "n_train": 46551,
+   "n_test": 12,
+   "n_test_actives": 5,
+   "sha_train": "03ac8492b6c9685b",
+   "sha_test": "b3d4e96726a84756",
+   "held_mol_ids": [
+    "m_236",
+    "m_280"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m240x7",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 7,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 96
+   },
+   "n_train": 46462,
+   "n_test": 101,
+   "n_test_actives": 5,
+   "sha_train": "bd976a65f8258a7c",
+   "sha_test": "f2b087fdb6543f0e",
+   "held_mol_ids": [
+    "m_130",
+    "m_319",
+    "m_34",
+    "m_488",
+    "m_509",
+    "m_561",
+    "m_575"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m222x2",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 2,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 125
+   },
+   "n_train": 46432,
+   "n_test": 131,
+   "n_test_actives": 6,
+   "sha_train": "74eac2039a731320",
+   "sha_test": "6929650fc56a93d5",
+   "held_mol_ids": [
+    "m_491",
+    "m_541"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m114x2",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 2,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 7
+   },
+   "n_train": 46550,
+   "n_test": 13,
+   "n_test_actives": 6,
+   "sha_train": "cf2ec2e0d324875d",
+   "sha_test": "c8a3e7ee17b1db90",
+   "held_mol_ids": [
+    "m_289",
+    "m_346",
+    "m_348"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m50x4",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 4,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 153
+   },
+   "n_train": 46404,
+   "n_test": 159,
+   "n_test_actives": 6,
+   "sha_train": "f6b959a5766b6725",
+   "sha_test": "fbc51b72701cc5e9",
+   "held_mol_ids": [
+    "m_220",
+    "m_490",
+    "m_520",
+    "m_522",
+    "m_524",
+    "m_526"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m288x5",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 5,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 66
+   },
+   "n_train": 46492,
+   "n_test": 71,
+   "n_test_actives": 5,
+   "sha_train": "14453cd27fd6964f",
+   "sha_test": "296099e34ba7dcc0",
+   "held_mol_ids": [
+    "m_159",
+    "m_222",
+    "m_423",
+    "m_5",
+    "m_587"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m281x3",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 3,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 8,
+    "test_inactives": 48
+   },
+   "n_train": 46507,
+   "n_test": 56,
+   "n_test_actives": 8,
+   "sha_train": "5c5f9c46d5bbdc74",
+   "sha_test": "e31896453bac425b",
+   "held_mol_ids": [
+    "m_301",
+    "m_421",
+    "m_592"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m138x5",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 5,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 66
+   },
+   "n_train": 46491,
+   "n_test": 72,
+   "n_test_actives": 6,
+   "sha_train": "1e989ef520c984ff",
+   "sha_test": "d526a39ebfc82434",
+   "held_mol_ids": [
+    "m_17",
+    "m_248",
+    "m_307",
+    "m_349",
+    "m_357",
+    "m_454",
+    "m_458"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m159x3",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 3,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 42
+   },
+   "n_train": 46516,
+   "n_test": 47,
+   "n_test_actives": 5,
+   "sha_train": "f78284c617d7e76f",
+   "sha_test": "33420cf931093b59",
+   "held_mol_ids": [
+    "m_306",
+    "m_545",
+    "m_73"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m279x6",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 6,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 20
+   },
+   "n_train": 46537,
+   "n_test": 26,
+   "n_test_actives": 6,
+   "sha_train": "57a416270cbdd7d4",
+   "sha_test": "b336ad3c5f814927",
+   "held_mol_ids": [
+    "m_172",
+    "m_287",
+    "m_293",
+    "m_336",
+    "m_361",
+    "m_576"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m28x2",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 2,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 10
+   },
+   "n_train": 46548,
+   "n_test": 15,
+   "n_test_actives": 5,
+   "sha_train": "3a4cb600677a3fa0",
+   "sha_test": "009ae113113eec15",
+   "held_mol_ids": [
+    "m_585",
+    "m_77"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m61x12",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 12,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 87
+   },
+   "n_train": 46471,
+   "n_test": 92,
+   "n_test_actives": 5,
+   "sha_train": "a06ca074fd34e81b",
+   "sha_test": "d132fab61c3622a5",
+   "held_mol_ids": [
+    "m_136",
+    "m_152",
+    "m_181",
+    "m_232",
+    "m_277",
+    "m_283",
+    "m_308",
+    "m_325",
+    "m_373",
+    "m_374",
+    "m_380",
+    "m_440",
+    "m_456",
+    "m_544"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m162x4",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 4,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 138
+   },
+   "n_train": 46420,
+   "n_test": 143,
+   "n_test_actives": 5,
+   "sha_train": "12423ed01c4b308a",
+   "sha_test": "c802e91d6b1a54e1",
+   "held_mol_ids": [
+    "m_259",
+    "m_503",
+    "m_549",
+    "m_558",
+    "m_580"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m19x5",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 5,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 55
+   },
+   "n_train": 46502,
+   "n_test": 61,
+   "n_test_actives": 6,
+   "sha_train": "60561bb4ce9edef7",
+   "sha_test": "b27a6e73378f219f",
+   "held_mol_ids": [
+    "m_148",
+    "m_149",
+    "m_254",
+    "m_303",
+    "m_353",
+    "m_360"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m188x6",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 6,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 6,
+    "test_inactives": 467
+   },
+   "n_train": 46090,
+   "n_test": 473,
+   "n_test_actives": 6,
+   "sha_train": "507214a1a16adc3f",
+   "sha_test": "bebaa2da15363030",
+   "held_mol_ids": [
+    "m_356",
+    "m_464",
+    "m_470",
+    "m_572",
+    "m_595",
+    "m_99"
+   ]
+  },
+  {
+   "fold_id": "molecule_cold_m57x2",
+   "cell": "molecule_cold",
+   "meta": {
+    "cutoff": 0.6,
+    "linkage": "single",
+    "held_clusters": 2,
+    "merged": true,
+    "n_clusters_total": 344,
+    "test_actives": 5,
+    "test_inactives": 429
+   },
+   "n_train": 46129,
+   "n_test": 434,
+   "n_test_actives": 5,
+   "sha_train": "f858f3368959bc91",
+   "sha_test": "0b80a7a294713910",
+   "held_mol_ids": [
+    "m_240",
+    "m_313"
+   ]
+  }
+ ]
+}
