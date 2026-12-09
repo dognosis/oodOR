@@ -10,9 +10,9 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from olfbench import labels as L
-from olfbench.core import Dataset, Fold
-from olfbench.tests.conftest import make_receptor_dataset
+from oodor import labels as L
+from oodor.core import Dataset, Fold
+from oodor.tests.conftest import make_receptor_dataset
 
 
 # ------------------------------------------------------------------ Fold contract
@@ -118,7 +118,7 @@ def test_fingerprint_ignores_row_order(ds):
 
 
 def test_fingerprint_is_version_tagged_and_filename_safe(ds):
-    """The string names cache files on a Windows volume, so it must not contain ':'."""
+    """The string names cache files, so it must not contain ':' (illegal on Windows)."""
     fp = ds.fingerprint()
     assert fp.startswith("v2-")
     assert ":" not in fp
@@ -186,14 +186,12 @@ def test_unknown_policy_is_refused_by_name():
 
 # -------------------------------------------------- which arms a dataset admits
 # These pin run.arm_is_defined(), the rule that decides whether an arm appears in a
-# results table at all. It replaced a single needs_target_representation flag that
-# could not distinguish "needs residues" from "needs to have seen this target", and
-# so skipped the receptor-blind floors on exactly the datasets where they are the
-# only baseline available. Getting this wrong does not raise -- it silently shrinks
-# the comparison, which is the kind of error a results table cannot show you.
+# results table at all. It must tell "needs residues" (undefined for a word) from "needs
+# to have seen this target" (defined wherever a target has an id). Getting it wrong does
+# not raise: it silently shrinks the comparison, which a results table cannot show.
 def _registered():
-    import olfbench  # noqa: F401  -- populates MODELS
-    from olfbench.core import MODELS
+    import oodor  # noqa: F401  -- populates MODELS
+    from oodor.core import MODELS
     return MODELS
 
 
@@ -204,26 +202,28 @@ def test_every_registered_arm_declares_a_known_target_feature_source():
 
 
 def test_sequence_arms_are_undefined_on_percepts_and_identity_arms_are_not(percept_ds, ds):
-    from olfbench.run import arm_is_defined
-    models = _registered()
-    seq = [n for n, c in models.items() if c.target_feature_source == "sequence"]
-    ident = [n for n, c in models.items() if c.target_feature_source == "identity"]
-    assert seq and ident, "fixture assumes both kinds of arm are registered"
+    from oodor.core import Model
+    from oodor.run import arm_is_defined
 
-    for n in seq:
-        assert not arm_is_defined(models[n], percept_ds), f"{n} must be skipped on percepts"
-        assert arm_is_defined(models[n], ds), f"{n} must run on receptors"
-    for n in ident:
-        assert arm_is_defined(models[n], percept_ds), (
-            f"{n} is an identity tag -- it needs the target SEEN, not sequenced, so it "
-            "must stay in as a floor on a perceptual dataset")
+    class NeedsResidues(Model):
+        target_feature_source = "sequence"
+
+    assert not arm_is_defined(NeedsResidues, percept_ds)
+    assert arm_is_defined(NeedsResidues, ds)
+
+    identity = [c for c in _registered().values() if c.target_feature_source == "identity"]
+    assert identity, "expected at least one registered identity-tag arm"
+    for cls in identity:
+        assert arm_is_defined(cls, percept_ds), (
+            f"{cls.name} is an identity tag: it needs the target seen, not sequenced, so "
+            "it must stay in as a floor on a perceptual dataset")
 
 
 def test_the_receptor_blind_floor_survives_on_a_percept_dataset(percept_ds):
     """ecfp_randomtag_hgb is the floor the headline receptor-cold claim is measured
     against. If it were skipped on perceptual data there would be no floor there at
     all, and a weak model would look like the best available."""
-    from olfbench.run import arm_is_defined
+    from oodor.run import arm_is_defined
     models = _registered()
     assert "ecfp_randomtag_hgb" in models
     assert arm_is_defined(models["ecfp_randomtag_hgb"], percept_ds)
@@ -231,7 +231,7 @@ def test_the_receptor_blind_floor_survives_on_a_percept_dataset(percept_ds):
 
 def test_arms_with_no_target_features_run_everywhere(percept_ds):
     """Molecule-only and marginal arms read no target representation at all."""
-    from olfbench.run import arm_is_defined
+    from oodor.run import arm_is_defined
     for n, c in _registered().items():
         if c.target_feature_source is None:
             assert arm_is_defined(c, percept_ds), f"{n} needs nothing from the target"

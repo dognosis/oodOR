@@ -1,11 +1,10 @@
-"""Synthetic fixtures. Nothing here touches M2OR or any file on disk.
+"""Synthetic fixtures. Nothing here touches a real dataset or any file on disk.
 
-WHY SYNTHETIC. A test that needs the real 286-fold benchmark is not a test, it is a
-re-run: slow, and it cannot assert anything the data does not already happen to show.
-These fixtures are built so that the answer is known BEFORE the code runs -- we plant
-a near-duplicate receptor at a known identity and then demand that the splitter never
-separates it. That is the OR4F bug (six training sequences >=98.7% identical to a held
-receptor, carrying 217 pairs) reduced to six receptors and thirty-six pairs.
+A test that needs the real benchmark is a re-run, not a test: slow, and unable to assert
+anything the data does not already happen to show. These fixtures are built so the answer
+is known before the code runs. We plant a near-duplicate receptor at a known identity
+(two of 150 residues differ) and demand that the splitter never separates it from its
+twin, which is the leak that holding out by identifier produces.
 """
 from __future__ import annotations
 
@@ -13,7 +12,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from olfbench.core import Dataset
+from oodor.core import Dataset
 
 AA = list("ACDEFGHIKLMNPQRSTVWY")
 
@@ -21,7 +20,7 @@ AA = list("ACDEFGHIKLMNPQRSTVWY")
 # are deliberately unlike them and unlike each other.
 SMILES = ["CCO", "CCCO", "CCCCO", "c1ccccc1", "Cc1ccccc1", "O=C(C)Oc1ccccc1C(=O)O"]
 
-NEAR_DUP_IDENTITY = 1 - 2 / 150     # 0.9867 -- the OR4F case, to 3 decimals
+NEAR_DUP_IDENTITY = 1 - 2 / 150     # 0.9867
 
 
 def _random_seq(rng, n=150):
@@ -102,5 +101,5 @@ def isolated_cache(tmp_path, monkeypatch):
     NAME and fingerprint. Without this, a fixture named "synth" would read a matrix a
     previous test wrote, and the suite would pass for the wrong reason.
     """
-    import olfbench.splits as S
+    import oodor.splits as S
     monkeypatch.setattr(S, "CACHE", tmp_path / "cache")

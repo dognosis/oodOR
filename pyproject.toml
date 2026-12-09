@@ -3,14 +3,14 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "olfbench"
+name = "oodor"
 version = "0.1.0"
-description = "An out-of-distribution benchmark for odorant-olfactory receptor prediction"
+description = "OODOR: an out-of-distribution benchmark for odorant-olfactory receptor prediction"
 readme = "README.md"
-requires-python = ">=3.8"
-authors = [{ name = "Mohith Talluri", email = "mohith@dognosis.tech" }]
+requires-python = ">=3.11"
+authors = [{ name = "Mohith Talluri" }]
 license = { text = "MIT" }
-# The split files and result CSVs are data, not code, and are CC BY 4.0.
+# The frozen splits and result CSVs are data, not code, and are CC BY 4.0.
 # See LICENSE-DATA.
 classifiers = [
   "License :: OSI Approved :: MIT License",
@@ -23,12 +23,21 @@ dependencies = [
   "pandas",
   "scikit-learn",
   "scipy",
-  "rdkit",
+  "rdkit>=2022.9",
   "edlib",
 ]
 
+[project.scripts]
+oodor = "oodor.__main__:main"
+
 [project.optional-dependencies]
-esm = ["torch"]
+test = ["pytest"]
 
 [tool.setuptools.packages.find]
-include = ["olfbench*"]
+include = ["oodor*"]
+
+[tool.setuptools.package-data]
+oodor = ["splits_frozen/**/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["oodor/tests"]

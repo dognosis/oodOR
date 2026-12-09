@@ -1,27 +1,27 @@
 # Licence for the split specifications and result files
 
-The MIT licence in `LICENSE` covers the code. This file covers the two things in
-this repository that are data rather than software:
+The MIT licence in `LICENSE` covers the code. This file covers the two things in this
+repository that are data rather than software:
 
-- `olfbench/splits_frozen/` — the frozen fold specifications
-- `olfbench/results/` — the published result CSVs
+- `oodor/splits_frozen/`: the frozen fold specifications
+- `results/`: the published result CSVs
 
-Both are released under **Creative Commons Attribution 4.0 International
-(CC BY 4.0)**: https://creativecommons.org/licenses/by/4.0/
+Both are released under **Creative Commons Attribution 4.0 International (CC BY 4.0)**:
+https://creativecommons.org/licenses/by/4.0/
 
 Attribution: "oodOR benchmark splits, Dognosis, CC BY 4.0."
 
 ## What these files do and do not contain
 
-The frozen splits are **integer indices** into a source table, with per-fold SHA
-checksums and a dataset fingerprint. They contain no SMILES, no amino-acid
-sequences, no activity values and no rows from any source dataset. The result
-files contain aggregate metrics only. We redistribute a split *specification*,
-not someone else's data.
+The frozen splits hold, for each fold, the identifiers (`mol_id`, `target_id`) of the
+molecules or receptors held out, or for the `random` cell the row indices of its test
+pairs, plus SHA-256 checksums and a dataset fingerprint. They contain no SMILES, no
+amino-acid sequences, no activity values and no rows from any source dataset. The result
+files contain aggregate metrics only. A split *specification* is redistributed, not
+someone else's data.
 
 ## Source datasets are not covered by this licence
 
-M2OR, GoodScents, Leffingwell and the OpenPOM curated GS-LF file are obtained by
-the user from their own sources and carry their own terms. Nothing here grants
-any right to them. See `docs/DATASETS_AND_PRIOR_ART.md` for the provenance and
-the licence status of each.
+M2OR, GoodScents, Leffingwell and the OpenPOM curated GS-LF file are obtained by the user
+from their own sources and carry their own terms. Nothing here grants any right to them.
+See `docs/DATA.md`.
