@@ -119,7 +119,7 @@ The perceptual literature measures real chemistry: its models sit 0.26–0.30 ab
 that had not been measured. The benchmark discriminates; it does not only demolish.
 
 OpenPOM's curated file encodes every unannotated (molecule, descriptor) cell as 0. The
-`gslf` build here drops those 725,812 cells instead, since GoodScents and Leffingwell use
+`gslf` build here drops its 56,814 unannotated cells instead, since GoodScents and Leffingwell use
 different vocabularies and a blank means "not annotated by this source", and inventing
 negatives inflates AUROC. The floor sits in the same place on both: 0.587 against 0.579.
 `pooled_auc` answers a different question: there the floor is the per-descriptor base

@@ -9,6 +9,16 @@ when the run started and is not a version. `perfold` has one row per (fold, arm)
 Bootstrap intervals depend on the random seed, so a recomputation agrees with the printed
 interval to about the third decimal, not exactly.
 
+## Reproducing a number
+
+Floors are deterministic and reproduce to every digit: rerunning `molecule_marginal` on the
+first three frozen `target_cold` folds with current library versions (scikit-learn 1.9,
+SciPy and RDKit 2026 releases) gave the published pooled AUCs exactly (0.7750, 0.9111,
+0.7258). Fitted arms depend on library versions: `ecfp_hgb` differed by at most 0.002 on
+those folds, and the random-tag control `ecfp_randomtag_hgb` by up to 0.064, since its
+score on pure noise is sensitive to the random draw. Compare fitted arms by margin over
+folds, not by a single fold's AUC.
+
 ## Claim to file
 
 | Claim | File | How to get it |

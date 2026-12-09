@@ -79,7 +79,7 @@ def gslf(min_positives: int = 30) -> Dataset:
     print(f"  gslf: {len(label_cols)} descriptors -> {len(keep)} "
           f"with >={min_positives} positives")
     w = w.drop_duplicates("IsomericSMILES").reset_index(drop=True)
-    w["mol_id"] = "gslf_" + w.index.astype(str)
+    w = w.assign(mol_id="gslf_" + w.index.astype(str))
     long = w.melt(id_vars=["mol_id"], value_vars=keep, var_name="target_id", value_name="y")
     n_blank = int(long.y.isna().sum())
     long = long[long.y.notna()]
@@ -102,7 +102,7 @@ def gslf_openpom() -> Dataset:
     w = pd.read_csv(paths.require(paths.GSLF_OPENPOM))
     label_cols = [c for c in w.columns if c not in ("nonStereoSMILES", "descriptors")]
     w = w.drop_duplicates("nonStereoSMILES").reset_index(drop=True)
-    w["mol_id"] = "pom_" + w.index.astype(str)
+    w = w.assign(mol_id="pom_" + w.index.astype(str))
     long = w.melt(id_vars=["mol_id"], value_vars=label_cols,
                   var_name="target_id", value_name="y")
     long = long[long.y.notna()]

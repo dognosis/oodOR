@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "OODOR: an out-of-distribution benchmark for odorant-olfactory receptor prediction"
 readme = "README.md"
 requires-python = ">=3.11"
-authors = [{ name = "Mohith Talluri" }]
+authors = [{ name = "Dognosis" }, { name = "Mohith Talluri" }]
 license = { text = "MIT" }
 # The frozen splits and result CSVs are data, not code, and are CC BY 4.0.
 # See LICENSE-DATA.
