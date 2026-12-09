@@ -1,32 +1,23 @@
-"""Write fold membership to disk so a published number names a reproducible split.
+"""Freeze folds to disk so a published number names a reproducible split.
 
-WHY ENTITY IDS AND NOT PAIR INDICES. A fold could be frozen as the row numbers it
-holds out, but those are meaningless to anyone who assembles the pair table in a
-different order, and they say nothing about what the fold asks. A cold fold is
-*defined* by which molecules or receptors are unseen, so that is what is stored:
-mol_id / target_id lists. Anyone with the source data reconstructs the fold without
-rerunning the clustering, without edlib, and without reproducing our RNG. The
-clustering becomes an implementation detail of how the split was DESIGNED rather
-than something a user must re-execute to USE it.
+A cold fold is defined by which molecules or receptors are unseen, so that is what is
+stored: lists of `mol_id` / `target_id`. Anyone holding the source data can rebuild the
+fold without re-running the clustering, without edlib, and without reproducing our random
+number stream. The random cell is not entity-defined (it is an arbitrary partition of
+pairs), so its test row indices are stored directly; that cell is only portable to a copy
+of the data in the same row order.
 
-WHY CHECKSUMS TOO. Entity lists are the definition; the index arrays are what gets
-scored. A sha256 over each fold's sorted train and test indices turns "I think I
-rebuilt your split" into a check that either passes or fails. load_frozen() verifies
-them and refuses to hand back a fold that does not match.
+Each fold also stores a SHA-256 over its sorted train and test indices. `load_frozen`
+rebuilds the fold and refuses to return it if the checksums differ, and refuses a dataset
+whose fingerprint differs from the one the splits were cut from.
 
-THE RANDOM CELL IS DIFFERENT. It is not entity-defined -- it is an arbitrary
-partition of pairs -- so its test row indices are stored directly. That is honest
-about what that cell is, and it is the reason the random cell cannot be ported to a
-differently-ordered copy of the data while the cold cells can.
-
-    python -m olfbench.freeze --dataset m2or --out olfbench/splits_frozen
+    oodor freeze --dataset m2or --out oodor/splits_frozen
 """
 from __future__ import annotations
 
 import argparse
 import hashlib
 import json
-import subprocess
 import time
 from pathlib import Path
 
@@ -34,18 +25,21 @@ import numpy as np
 import pandas as pd
 
 from . import splits
-from .core import Dataset, Fold
+from .core import Dataset, Fold, source_commit
 from .datasets import load
 
 VERSION = "v1"
+SPLITS_DIR = Path(__file__).parent / "splits_frozen"
 
 
-def _commit():
-    try:
-        return subprocess.run(["git", "rev-parse", "--short", "HEAD"], capture_output=True,
-                              text=True, cwd=Path(__file__).parent).stdout.strip() or "unknown"
-    except Exception:
-        return "unknown"
+def frozen_dir(dataset: str) -> Path:
+    """Where the shipped frozen splits for `dataset` live."""
+    path = SPLITS_DIR / f"{dataset}_{VERSION}"
+    if not path.exists():
+        raise FileNotFoundError(
+            f"no frozen splits for dataset {dataset!r} (looked in {path}). "
+            f"Create them with: oodor freeze --dataset {dataset}")
+    return path
 
 
 def _sha(idx: np.ndarray) -> str:
@@ -53,17 +47,13 @@ def _sha(idx: np.ndarray) -> str:
 
 
 def _held(ds: Dataset, fold: Fold, col: str) -> list[str]:
-    """Entities ABSENT FROM TRAIN -- which is the fold's actual definition.
+    """Entities absent from train, which is the fold's actual definition.
 
-    Not "present in test". In both_cold a pair touching a held molecule OR a held
-    target, but not both, lands in neither train nor test: test is the intersection,
-    train is the pairs touching neither. So an entity can be genuinely held out and
-    never appear in the test set at all. Defining held = (everything - train) catches
-    those; defining it from the test side silently drops them and the rebuilt train
-    set comes out too large. The checksum caught exactly that.
-
-    For molecule_cold and target_cold train and test partition the pairs, so the two
-    definitions agree and this changes nothing."""
+    Not "present in test": in both_cold a pair touching a held molecule or a held target,
+    but not both, lands in neither train nor test. An entity can therefore be held out
+    and never appear in test. Defining held as (everything - train) catches those. For
+    molecule_cold and target_cold the two definitions agree.
+    """
     tr = ds.pairs.iloc[fold.train]
     return sorted(set(ds.pairs[col].astype(str)) - set(tr[col].astype(str)))
 
@@ -71,14 +61,10 @@ def _held(ds: Dataset, fold: Fold, col: str) -> list[str]:
 def _both_cold_held(ds: Dataset, fold: Fold):
     """The held entity sets for a both_cold draw, recovered from its recorded seed.
 
-    These cannot be read off the fold's index arrays. both_cold holds out a FRACTION
-    of clusters on each axis and tests on the intersection, so a pair touching a held
-    molecule or a held target but not both is in neither train nor test. Reading the
-    held set from the test side misses entities whose pairs all fell in that gap;
-    reading it from the train side wrongly includes entities that are not held but
-    happen to have every pair touching a held target. Only cluster membership is the
-    truth, and only the splitter knows it -- so it is reproduced here, ONCE, at freeze
-    time. Consumers never rerun this: they get the expanded id lists.
+    They cannot be read off the index arrays: both_cold holds out a fraction of clusters
+    on each axis and tests on the intersection, so entities whose pairs all fall in the
+    gap appear in neither train nor test. Only the splitter knows the cluster membership,
+    so it is reproduced once, here, at freeze time. Consumers read the expanded id lists.
     """
     m = fold.meta
     mc = pd.Series(splits.entity_clusters(ds, "molecule", m["mol_cutoff"]))
@@ -157,7 +143,7 @@ def load_frozen(ds: Dataset, path, cell: str) -> list[Fold]:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dataset", default="m2or")
-    ap.add_argument("--out", default=str(Path(__file__).parent / "splits_frozen"))
+    ap.add_argument("--out", default=str(SPLITS_DIR))
     ap.add_argument("--cutoff", type=float, default=0.60)
     a = ap.parse_args()
 
@@ -174,7 +160,7 @@ def main():
                active_rate=round(ds.active_rate, 6), label_policy=ds.label_policy,
                target_kind=ds.target_kind, mol_cutoff=a.cutoff, seq_cutoff=a.cutoff,
                linkage="single", min_per_class=5, merge_small=True,
-               git_commit=_commit(), created=time.strftime("%Y-%m-%dT%H:%M:%S"),
+               git_commit=source_commit(), created=time.strftime("%Y-%m-%dT%H:%M:%S"),
                cells={}, undefined_cells={})
     if not ds.supports_target_cold:
         man["undefined_cells"] = {c: f"targets are {ds.target_kind}s with no representation"
@@ -191,11 +177,10 @@ def main():
     print(f"\nwrote manifest -> {out / 'manifest.json'}")
 
     print("\n=== verifying every fold rebuilds from its frozen record ===")
-    bad = 0
     for cell in cells:
         folds = load_frozen(ds, out, cell)
         print(f"  {cell:<15} {len(folds)} folds rebuilt and checksum-verified")
-    print("OK" if bad == 0 else f"{bad} FAILED")
+    print("OK")
 
 
 if __name__ == "__main__":

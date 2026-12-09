@@ -1,9 +1,7 @@
-"""Core types and registries for the machine-olfaction benchmark.
+"""Core types and registries.
 
-THE UNIFYING MOVE
------------------
-Every dataset in this field is a sparse matrix of (molecule x target) -> response.
-What changes between datasets is only what a *target* is:
+Every dataset in this field is a sparse matrix of (molecule x target) -> response. Only
+the meaning of a target changes:
 
     dataset            target_kind   a target is...
     M2OR, M2iOR        receptor      an OR amino-acid sequence
@@ -11,20 +9,18 @@ What changes between datasets is only what a *target* is:
     Mainland           receptor      an OR sequence (luciferase readout)
     GoodScents/Leff.   percept       a word ("fruity", "woody")
 
-Forcing all four into one `Dataset` is what lets one split live in one place and one
-model be scored on all of them. It also makes the limits explicit rather than silent:
-a target of kind `percept` has no sequence, so a target-cold split over it is declared
-UNDEFINED (see splits.py) instead of being faked. That declaration IS the answer to
-"can a perceptual model enter this benchmark" -- it can, in the molecule-cold cells only.
+Putting all of them in one `Dataset` lets one split implementation and one set of models
+serve every dataset. It also makes the limits explicit: a `percept` target has no
+sequence, so a target-cold split over it is undefined and raises (see splits.py).
 
-Registries are plain dicts. Nothing is imported for its side effects except in
-olfbench/__init__.py, so `python -c "import olfbench"` is enough to populate them.
+Registries are plain dicts, populated when the package is imported.
 """
 from __future__ import annotations
 
 import hashlib
-import json
+import subprocess
 from dataclasses import dataclass, field
+from pathlib import Path
 from typing import Callable
 
 import numpy as np
@@ -33,6 +29,16 @@ import pandas as pd
 FINGERPRINT_VERSION = 2       # bump whenever the hash INPUT changes, never the format
 TARGET_KINDS = ("receptor", "osn", "percept")
 LABEL_ORIGINS = ("binary", "continuous")
+
+
+def source_commit() -> str:
+    """Short commit hash of the checkout this package runs from, or "unknown"."""
+    try:
+        out = subprocess.run(["git", "rev-parse", "--short", "HEAD"], capture_output=True,
+                             text=True, cwd=Path(__file__).parent)
+        return out.stdout.strip() or "unknown"
+    except Exception:
+        return "unknown"
 
 
 @dataclass
@@ -90,28 +96,15 @@ class Dataset:
         return self.target_kind in ("receptor", "osn")
 
     def fingerprint(self) -> str:
-        """Content hash. Goes into every result row so a number names its input.
+        """Content hash of what is scored, stored in every result row.
 
-        v2 COVERS THE FEATURES, NOT ONLY THE LABELS. v1 hashed (mol_id, target_id, y)
-        and nothing else. Correct a SMILES string or update a receptor sequence and
-        every id and every label stays put, so the fingerprint did not move -- while
-        the features, the similarity matrices, the clusters, the folds and every AUC
-        did. Two runs either side of such a fix claimed identical provenance. That is
-        the one failure this field exists to prevent, so v2 hashes the smiles and the
-        sequence as well.
+        Covers the pair ids and labels, and the SMILES and sequences of every entity a
+        pair references, so correcting a structure changes the fingerprint. Entities no
+        pair uses are ignored, and the hash does not depend on row order.
 
-        ONLY REFERENCED ENTITIES. A molecule sitting in `molecules` that no pair uses
-        changes no result, so it must not change the fingerprint. Hashing the whole
-        table would make the field fire on edits that cannot move a number.
-
-        SORTED BY ID. The hash is a property of the content, not of the row order a
-        loader happened to emit.
-
-        The "v2-" prefix is deliberate. A v1 row (16 bare hex characters) and a v2 row
-        are distinguishable on sight; without it the two schemes would be silently
-        incomparable, which is the same defect in a new coat. A hyphen and not a colon
-        because this string is used to name cache files, and a colon is not a legal
-        filename character on the Windows volume this repo lives on.
+        The "v2-" prefix names the hashing scheme (v1 hashed ids and labels only), so a
+        v1 and a v2 fingerprint are never mistaken for each other. A hyphen, not a
+        colon, because the string is used in cache file names.
         """
         h = hashlib.sha256()
         for col in ("mol_id", "target_id", "y"):
@@ -183,24 +176,23 @@ class Fold:
 
 
 class Model:
-    """A benchmark arm. Everything -- trivial lookup to GNN -- implements this.
+    """A benchmark arm: anything from a lookup table to a neural network.
 
-    fit() gets the training pairs of ONE fold and the Dataset for features. It must not
-    look at test pairs; that is the whole contract. predict() returns a score per test
-    pair, higher = more likely active.
+    `fit` receives one fold's training pairs and the Dataset (for features) and must not
+    look at test pairs. `predict` returns one score per test pair, higher meaning more
+    likely active.
 
-    `ctx` carries the fold's metadata, including the cluster assignment of every entity.
-    Control arms need it: a random-tag control must draw one tag per CLUSTER, not per
-    receptor, or it gets a resolution a real receptor encoding cannot have and the
-    comparison is rigged in the encoding's favour.
+    `ctx` carries fold metadata, including the cluster of every entity. Control arms use
+    it: a random-tag control draws one tag per cluster, not per entity, so it has the
+    same resolution as a real encoding and the comparison is not rigged.
     """
 
     name = "unnamed"
-    # What the arm needs from the TARGET side, which decides where it is defined:
-    #   None       nothing -- molecule features only
-    #   "identity" a tag per target; needs only that the target was SEEN in training,
+    # What the arm needs from the target side, which decides where it is defined:
+    #   None       nothing: molecule features only
+    #   "identity" a tag per target; needs only that the target was seen in training,
     #              so it is defined wherever a target has an id, words included
-    #   "sequence" a residue-derived encoding (ESM, Grantham); undefined for words
+    #   "sequence" a residue-derived encoding; undefined for words
     target_feature_source = None
     kind = "classical"                    # classical | lookup | deep
 

@@ -9,7 +9,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from olfbench import metrics as M
+from oodor import metrics as M
 
 
 # ------------------------------------------------------- pooled vs within-target
@@ -45,17 +45,14 @@ def test_within_target_auc_skips_single_class_targets():
 
 # ----------------------------------------------------------------- tier stratum
 def test_pooled_auc_can_sit_below_chance_while_every_stratum_is_perfect():
-    """The molOR c82 pathology, reduced.
+    """The tier-confound pathology, reduced.
 
     Two assay tiers. ec50 is 50% active and the model scores it LOW; primary is 10%
     active and the model scores it HIGH. Inside each tier the ranking is perfect
     (AUC 1.0). Pooled, it is 0.464 -- below chance.
 
-    NOTE, and this is a real observation about by_tier(): tier_spread is 0.0 here,
-    because both strata score 1.0. So spread alone does NOT catch this case. The
-    quantity that does is tier_oracle_auc (0.738), which says assay identity is
-    doing the ranking. Worth reflecting in the by_tier docstring, which currently
-    calls spread "THE FLAG".
+    tier_spread is 0.0 here because both strata score 1.0, so spread alone does not catch
+    this case. tier_oracle_auc (0.738) does: it says assay identity is doing the ranking.
     """
     test = pd.DataFrame({
         "target_id": ["A"] * 20,
@@ -165,7 +162,7 @@ def _per_fold(n_folds=20, n_confounded=6, arm_margin=-0.02):
 
 
 def test_summarise_records_the_tier_confound_as_columns_not_only_as_a_warning():
-    from olfbench.run import TIER_CONFOUND_CUTOFF, summarise
+    from oodor.run import TIER_CONFOUND_CUTOFF, summarise
     s = summarise(_per_fold(n_folds=20, n_confounded=6))
     for col in ("pooled_auc_clean", "n_folds_clean", "n_folds_tier_confounded",
                 "tier_oracle_mean", "tier_confound_cutoff", "margin_clean"):
@@ -177,7 +174,7 @@ def test_summarise_records_the_tier_confound_as_columns_not_only_as_a_warning():
 
 def test_pooled_auc_clean_excludes_exactly_the_confounded_folds():
     """The clean mean must be taken over the unconfounded folds and nothing else."""
-    from olfbench.run import summarise
+    from oodor.run import summarise
     pf = _per_fold(n_folds=20, n_confounded=6)
     s = summarise(pf).set_index("model")
     ok = pf[pf.status == "ok"]
@@ -200,7 +197,7 @@ def test_margin_and_pooled_auc_rank_identically_on_the_common_fold_set():
     is addressed by the margin being paired at all, and reported by the _clean
     columns, not by the order of rows.
     """
-    from olfbench.run import summarise
+    from oodor.run import summarise
     s = summarise(_per_fold(arm_margin=-0.02))
     assert list(s.model) == ["molecule_marginal", "arm"]
     assert s.margin.is_monotonic_decreasing
@@ -214,7 +211,7 @@ def test_margin_and_pooled_auc_rank_identically_on_the_common_fold_set():
 
 def test_summarise_still_works_when_no_tier_information_exists():
     """Datasets with no assay tier must not acquire confound columns claiming zero."""
-    from olfbench.run import summarise
+    from oodor.run import summarise
     pf = _per_fold().drop(columns=["tier_oracle_auc", "tier_min_auc", "tier_spread"])
     s = summarise(pf)
     assert "n_folds_tier_confounded" not in s.columns, (

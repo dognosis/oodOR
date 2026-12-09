@@ -1,8 +1,16 @@
 __pycache__/
 *.pyc
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+build/
+dist/
+
+# Local data and run output
+data/
+oodor_results/
 .cache/
 *.npy
 *.pth
 *.log
-.ipynb_checkpoints/
-.venv/

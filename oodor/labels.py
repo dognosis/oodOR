@@ -1,28 +1,24 @@
-"""Label policies: how a continuous reading becomes the 0/1 this benchmark scores.
+"""Label policies: how a continuous reading becomes the 0/1 that gets scored.
 
-WHY THIS IS A MODULE AND NOT A CONSTANT
----------------------------------------
-Three of the datasets we want are not binary. Hallem & Carlson and Carey report
-spike rates; Mainland reports luciferase dose-response. Turning those into binary
-labels is a modelling decision that moves the answer, so it is named, versioned and
-recorded in every result row rather than buried in a loader.
+Some datasets are not binary (Hallem and Carey report spike rates, Mainland luciferase
+dose-response). Binarising them is a modelling decision that moves the answer, so the
+policy is named and recorded in every result row.
 
-The trap, stated plainly: pooled AUC depends on the threshold through the active
-rate, and the active rate per target varies a lot. A model that is good at ranking
-targets by promiscuity gains as the threshold moves. So the rule here is:
+Pooled AUC depends on the threshold through the active rate, and the active rate varies
+across targets. A model that ranks targets by promiscuity gains as the threshold moves.
+So:
 
-  1. Every continuous dataset declares a DEFAULT policy, chosen to match what the
-     source paper itself called a response, with the citation in the docstring.
-  2. `sweep()` re-labels at several thresholds; a headline claim on a continuous
-     dataset is not reportable until it survives the sweep.
-  3. The continuous value is kept in pairs.value, so Spearman rho is always
-     available next to AUC and never requires re-loading.
+  1. a continuous dataset declares a default policy that matches what its source paper
+     called a response;
+  2. `sweep()` re-labels at several thresholds, and a headline claim on a continuous
+     dataset should survive it;
+  3. the continuous value stays in `pairs.value`, so Spearman rho is always available
+     beside AUC.
 
-SPIKE RATES ARE SIGNED. Hallem/Carey report change from the solvent baseline, which
-goes negative when an odorant inhibits the neuron. `delta_spikes` thresholds the
-signed value (inhibition is NOT activation). `abs_delta_spikes` thresholds the
-magnitude (any modulation counts). They are different questions and both are here;
-neither is allowed to be the silent default.
+Spike rates are signed: they are the change from the solvent baseline and go negative
+when an odorant inhibits the neuron. `delta_spikes` thresholds the signed value
+(inhibition is not activation); `abs_delta_spikes` thresholds the magnitude (any
+modulation counts). They answer different questions and neither is a silent default.
 """
 from __future__ import annotations
 
@@ -41,7 +37,7 @@ def policy(name, *, applies_to, default_threshold=None, doc=""):
 
 
 @policy("native_binary", applies_to="binary",
-        doc="Pass the source's own Responsive flag through unchanged. M2OR, M2iOR.")
+        doc="Pass the source's own binary flag through unchanged (M2OR, M2iOR).")
 def native_binary(values: pd.Series, threshold=None) -> np.ndarray:
     v = pd.to_numeric(values, errors="raise").to_numpy()
     if not set(np.unique(v)) <= {0, 1}:
@@ -73,10 +69,9 @@ def ec50_cutoff(values: pd.Series, threshold=100e-6) -> np.ndarray:
 
 
 @policy("percentile", applies_to="continuous", default_threshold=0.90,
-        doc="Top (1-threshold) of values WITHIN each target are active. Fixes the "
-            "active rate per target by construction, which removes the promiscuity "
-            "signal from the labels -- a deliberately conservative control policy, "
-            "not a default. Any arm that still wins under it is not reading base rates.")
+        doc="The top (1 - threshold) of values within each target are active. Fixes "
+            "the active rate per target, which removes the promiscuity signal from the "
+            "labels: a conservative control policy, not a default.")
 def percentile(values: pd.Series, threshold=0.90, groups: pd.Series | None = None) -> np.ndarray:
     v = pd.to_numeric(values, errors="coerce")
     if groups is None:
@@ -100,7 +95,7 @@ def apply(name: str, values: pd.Series, threshold=None, groups=None) -> np.ndarr
 
 
 def sweep(name: str, values: pd.Series, thresholds) -> pd.DataFrame:
-    """Active rate at each threshold. Run this BEFORE quoting a number."""
+    """Active rate at each threshold. Run it before quoting a number."""
     rows = []
     for t in thresholds:
         y = apply(name, values, t)

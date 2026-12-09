@@ -1,6 +1,6 @@
 """The leak guarantee. If one file in this suite matters, it is this one.
 
-olfbench's entire claim is that a cold split is cold -- that no training entity
+oodor's entire claim is that a cold split is cold -- that no training entity
 exceeds `cutoff` similarity against any held-out entity. These tests assert that
 claim three ways:
 
@@ -15,12 +15,11 @@ from __future__ import annotations
 import importlib.util
 
 import numpy as np
-import pandas as pd
 import pytest
 
-from olfbench import splits as S
-from olfbench.core import Fold
-from olfbench.tests.conftest import NEAR_DUP_IDENTITY, make_receptor_dataset
+from oodor import splits as S
+from oodor.core import Fold
+from oodor.tests.conftest import NEAR_DUP_IDENTITY
 
 # Per-test, NOT module level. The cut itself is tested on hand-written similarity
 # matrices and needs neither library; skipping the whole module when edlib is absent
@@ -49,8 +48,8 @@ def test_single_linkage_keeps_a_near_duplicate_pair_together():
 
 def test_single_linkage_follows_a_chain():
     """A-B = 0.65 and B-C = 0.65 but A-C = 0.20. Single linkage puts all three in one
-    cluster; AVERAGE linkage would not, and that is exactly the bug this repo measured
-    (average linkage left 383 cross-cluster pairs above 60%). This test is what stops
+    cluster; AVERAGE linkage would not, and that is exactly the failure this guards against
+    (it leaves cross-cluster pairs above the cutoff). This test is what stops
     someone 'simplifying' method='single' to method='average' later."""
     sim = np.array([
         [1.00, 0.65, 0.20],
@@ -116,7 +115,7 @@ def test_audit_reports_no_violations_on_a_real_cold_fold(ds):
 
 @needs_edlib
 def test_audit_fires_on_a_fold_that_is_actually_leaky(ds):
-    """Build the OR4F bug on purpose: hold out R1 by NAME while its 98.67%-identical
+    """Build the leak on purpose: hold out R1 by NAME while its 98.67%-identical
     twin R0 stays in training. audit() must report the violation.
 
     Without this test the suite proves only that audit() returns zero -- which a
@@ -176,7 +175,7 @@ def test_audit_slice_and_recompute_give_the_same_answer(ds):
 @needs_edlib
 def test_both_audit_paths_catch_the_planted_leak(ds):
     """The leak-by-name fold, through both paths. The fast path must not be the one
-    that lets OR4F through."""
+    that lets this leak through."""
     test_idx = np.flatnonzero(ds.pairs.target_id == "R1")
     train_idx = np.flatnonzero(ds.pairs.target_id != "R1")
     leaky = Fold(train_idx, test_idx, "target_cold", "leaky_by_name")

@@ -1,12 +1,10 @@
-"""Metrics. Pooled AUC is the field's number; it is not sufficient on its own.
+"""Metrics.
 
-POOLED vs WITHIN-TARGET. Pooled AUC over a held-out set containing many receptors
-rewards knowing which receptors are promiscuous, which is base-rate knowledge, not
-pair prediction. Within-target AUC averages per-receptor AUCs and is blind to that.
-Both are always reported. Where they disagree, the disagreement is the finding.
-
-Positives are ~5.7% of M2OR, so AUPRC is reported too; AUC flatters a model on
-imbalanced data in a way AUPRC does not.
+Pooled AUC is the field's number but not sufficient alone. Over a held-out set with many
+receptors it rewards knowing which receptors are promiscuous (base-rate knowledge, not
+pair prediction). Within-target AUC averages per-target AUCs and is blind to that. Both
+are always reported; where they disagree, the disagreement is the finding. AUPRC is
+reported too, because AUC flatters a model on imbalanced data.
 """
 from __future__ import annotations
 
@@ -59,29 +57,27 @@ def bootstrap_ci(test, s, by="target_id", n_boot=N_BOOT, seed=0):
 def by_tier(test: pd.DataFrame, s: np.ndarray, col: str = "tier") -> dict:
     """AUC computed separately inside each label-quality stratum.
 
-    WHY THIS EXISTS. Pooled AUC over a held-out set is only interpretable when every
-    stratum in it ranks the same way. M2OR mixes three assay tiers whose base rates
-    differ by an order of magnitude (ec50 22.1% active, primaryScreening 4.4%,
-    secondaryScreening 3.5% across the whole set). A receptor cluster whose ec50 rows
-    are 53.6% active and whose primary rows are 2.3% active makes "which assay was
-    this row measured in" a near-perfect predictor of the label -- and a model that
-    sees only (molecule, sequence) cannot know it. Pooled AUC then scores a quantity
-    outside the model's input, and can land BELOW 0.5 while the model is above 0.9
-    inside every stratum. Observed on molOR cluster c82: pooled 0.264,
-    primaryScreening 0.910, ec50 0.224.
+    Pooled AUC over a held-out set is only interpretable when every stratum ranks the
+    same way. M2OR mixes three assay tiers whose base rates differ by an order of
+    magnitude (ec50 22.1% active, primaryScreening 4.4%, secondaryScreening 3.5%). When a
+    held-out receptor cluster is 54% active in one tier and 2% in another, "which assay
+    was this row measured in" predicts the label almost perfectly, and a model that sees
+    only (molecule, sequence) cannot know it. Pooled AUC then scores a quantity outside
+    the model's input and can land below 0.5 while the model is well above it inside
+    every stratum.
 
-    Returns fixed-width fields so the CSV schema does not depend on which tiers a
-    fold happens to contain:
-      tier_min_auc / tier_max_auc : worst and best stratum
-      tier_spread                 : max - min. THE FLAG. Large spread => pooled is
-                                    an average over strata that disagree, and should
-                                    not be quoted alone.
-      tier_oracle_auc             : AUC obtained by scoring each pair with its own
-                                    stratum's active rate IN THIS FOLD. An oracle --
-                                    it reads test labels -- so it is an upper bound on
-                                    how much of the fold's rankable signal is assay
-                                    identity rather than chemistry. Never a model.
-      tier_detail                 : JSON {tier: [n, active_rate, auc]}
+    Fixed-width fields, so the CSV schema does not depend on which tiers a fold holds:
+      tier_min_auc / tier_max_auc  worst and best stratum
+      tier_spread                  max - min. Large means pooled AUC averages over strata
+                                   that disagree. It can be 0 while pooled AUC is below
+                                   chance (every stratum perfect, but ordered against the
+                                   pooled ranking), so it is not sufficient on its own.
+      tier_oracle_auc              AUC from scoring each pair with its own stratum's
+                                   active rate in this fold. It reads test labels, so it
+                                   is an upper bound on how much rankable signal is assay
+                                   identity rather than chemistry. Never a model. This is
+                                   the flag to watch; see run.TIER_CONFOUND_CUTOFF.
+      tier_detail                  JSON {tier: [n, active_rate, auc]}
     """
     out = dict(n_tiers_scored=0, tier_min_auc=np.nan, tier_max_auc=np.nan,
                tier_spread=np.nan, tier_oracle_auc=np.nan, tier_detail="")
